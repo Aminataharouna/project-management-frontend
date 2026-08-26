@@ -1,0 +1,97 @@
+.settings-page {
+  min-height: 100vh;
+  background: #f8f9fc;
+  padding: 35px 45px;
+}
+
+.settings-header {
+  margin-bottom: 30px;
+}
+
+.back-button {
+  border: none;
+  background: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.back-button:hover {
+  background: #f0f1f5;
+}
+
+.settings-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.settings-title > svg {
+  font-size: 32px;
+  color: #635bff;
+}
+
+.settings-title h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #222;
+}
+
+.settings-title p {
+  margin: 5px 0 0;
+  color: #777;
+}
+
+.settings-card {
+  background: white;
+  border-radius: 14px;
+  padding: 30px;
+  max-width: 900px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.settings-card h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.setting-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.setting-item:last-child {
+  border-bottom: none;
+}
+
+.setting-item strong {
+  font-size: 16px;
+}
+
+.setting-item p {
+  margin: 6px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.setting-button {
+  border: none;
+  background: #635bff;
+  color: white;
+  padding: 9px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.setting-button:hover {
+  opacity: 0.9;
+}
